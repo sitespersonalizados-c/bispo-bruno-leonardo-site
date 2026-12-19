@@ -76,6 +76,13 @@
             "descricao": "Acompanhe a campanha do Efatá Novembro 2026.",
             "icone": "fa-door-open"
         },
+        {
+            "titulo": "Campanha: Efatá",
+            "fase_1": "Dia 1 ao 3",
+            "link_playlist": "https://youtube.com/playlist?list=PLebg-kn7KOY4&si=DsXw658MJh0_NWTi",
+            "descricao": "Acompanhe a campanha do Efatá Dezembro 2026.",
+            "icone": "fa-door-open"
+        },
         
         {
             "titulo": "Campanha: Revelar o Oculto e Escondido",
